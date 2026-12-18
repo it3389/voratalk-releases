@@ -1,21 +1,37 @@
-# IM Chat
+# VoraTalk
 
-[**Download test builds · 下载测试版**](https://github.com/it3389/imchat-releases/releases)
+[**Try VoraTalk in your browser**](https://vora-talk.duckdns.org/web/) · [**Download Android or Windows**](https://github.com/it3389/voratalk-releases/releases/tag/v0.1.0-beta.370) · [Website](https://vora-talk.duckdns.org/en/)
 
-Choose your file under **Assets** on the release page. Starting with build 368, you can choose from 17 interface languages at sign-in or in Settings, or follow your system language. These builds connect to a test server. Please use test accounts and sample data only.
+Send a screenshot from your phone to your PC, save a recipe for later, or start a voice or video call. VoraTalk works in 17 interface languages. You can sign up with a username and password, without a phone number or email.
 
-| Platform | File ending | How to start |
+### Try it on your own
+
+1. Create a test account and set a separate chat passphrase.
+2. Open **im bot**, your personal notebook. Send it two public links, then a few lines of text.
+3. Send `/links` as its own message. Your recent links appear together.
+
+Have two devices? Sign in to the same account on Android and Windows. Send a sample picture under 5 MB to **im bot** on one device and open it on the other.
+
+### Beta 370 downloads
+
+Choose a file under **Assets** on the [release page](https://github.com/it3389/voratalk-releases/releases/tag/v0.1.0-beta.370).
+
+| Platform | File | Getting started |
 | --- | --- | --- |
-| Android 7.0+ | `Android.apk` | Open the downloaded APK on your Android device. |
-| Windows x64 | `Windows-x64.zip` | Extract the entire ZIP, then run `im_chat_client.exe` inside the extracted folder. |
+| Android 7.0+ | `VoraTalk-0.1.0-370-Android.apk` | Open the APK on your Android device. This test build is debug-signed. |
+| Windows x64 | `VoraTalk-0.1.0-370-Windows-x64.zip` | Extract the entire ZIP, then run `im_chat_client.exe`. The Windows executables are unsigned. |
 
-GitHub’s automatic **Source code** archives contain only this download guide. The IM Chat application source is private.
+**Test server** · Use a test account and sample data only. VoraTalk is closed source. GitHub’s automatic **Source code** archives contain the download guide only.
 
-## 中文安装说明
+If you have visited the web app before and still see an older build, finish any work, close all VoraTalk tabs and reopen the web app.
 
-在[发布页](https://github.com/it3389/imchat-releases/releases)的 **Assets** 下选择对应平台的文件。从第 368 版起，界面支持 17 种语言，可跟随系统，也可在登录页或设置中切换。测试版连接测试服务器，请使用测试账号和示例数据。
+## 中文试用说明
 
-- **Android 7.0 及以上**　下载并打开以 `Android.apk` 结尾的安装包。
-- **Windows 64 位**　完整解压以 `Windows-x64.zip` 结尾的压缩包，在解压目录中运行 `im_chat_client.exe`。
+[网页版免安装体验](https://vora-talk.duckdns.org/web/) · [安卓与 Windows 下载](https://github.com/it3389/voratalk-releases/releases/tag/v0.1.0-beta.370) · [官网](https://vora-talk.duckdns.org/)
 
-本仓库仅用于分发安装包。GitHub 自动生成的 **Source code** 压缩包只包含这份说明文件。
+VoraTalk 支持 17 种界面语言。用用户名和密码注册测试账号，设置独立聊天口令后，打开 **im bot**，给自己发送几条公开链接，再单独发送 `/links` 即可找回。用同一账号登录安卓和 Windows，还可以在两端互传小于 5 MB 的示例图片。
+
+- **Android 7.0 及以上**　选择 APK。此测试包使用调试签名。
+- **Windows 64 位**　选择 ZIP，完整解压后运行 `im_chat_client.exe`。Windows 程序未签名。
+
+测试服请只用测试账号和示例数据。若浏览器仍显示旧版，请先保存工作，关闭所有 VoraTalk 网页后重新打开。本仓库仅提供下载说明和安装包，应用源码未公开。
